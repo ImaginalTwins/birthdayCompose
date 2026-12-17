@@ -1,12 +1,65 @@
-*.iml
-*.log
-.kotlin
+
+# Compiled files
+*.class
+*.jar
+*.war
+*.ear
+*.kexe
+*.klib
+*.kotlin_module
+
+# Kotlin / Native build artifacts
 build/
+out/
+bin/
+obj/
+.kotlin/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*.swo
+*~
+
+# IDEs and editors
+.idea/
+.vscode/
+.zed/
+*.iml
+
+# OS generated files
 .DS_Store
-captures
-**/module.xcodeproj/*
-!**/module.xcodeproj/project.pbxproj
-!**/module.xcodeproj/xcshareddata/
-!**/module.xcodeproj/project.xcworkspace/
-**/xcshareddata/WorkspaceSettings.xcsettings
-xcuserdata
+Thumbs.db
+desktop.ini
+
+# Windows batch and scripts
+*.bat
+*.cmd
+*.ps1
+
+# Linux / macOS scripts
+*.sh~
+*.DS_Store
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Debug files
+hs_err_pid*
+replay_pid*
+
+# Native compilation
+*.o
+*.so
+*.dll
+*.dylib
+*.exe
+
+# Kotlin/Native caches
+konan/
+
