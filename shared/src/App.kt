@@ -19,17 +19,14 @@ import org.jetbrains.compose.resources.painterResource
 
 import org.example.project.resources.Res
 import org.example.project.resources.compose_multiplatform
-
-@Composable
-fun Greeting(name: String) {
-  Text(text= "Hello $name!")
-}
+import org.example.utility.GreetingText
 
 @Composable
 @Preview(showBackground = true)
 @DevelopmentEntryPoint
 fun App() {
     MaterialTheme {
-      Greeting("Owen")
+      GreetingText(message = "Feliz Cumpleaños Owen!", from = "De parte de Eze")
+      
     }
 }

@@ -1,9 +1,19 @@
 package org.example.utility
 
-import androidx.compose.runtime.Composable
-import androidx.compose.material3.Text
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.ui.*
+import androidx.compose.ui.unit.sp
 
 @Composable
-fun Greeting(name: String) {
-    Text(text = "Hello $name!")
+fun GreetingText(message: String, from: String, modifier: Modifier = Modifier) {
+    Text(
+      text = message,
+      fontSize = 100.sp,
+      lineHeight = 116.sp,
+    )
+    Text(
+      text = from,
+      fontSize = 36.sp
+    )
 }
