@@ -21,12 +21,13 @@ import org.example.project.resources.Res
 import org.example.project.resources.compose_multiplatform
 import org.example.utility.GreetingText
 
+
 @Composable
 @Preview(showBackground = true)
 @DevelopmentEntryPoint
 fun App() {
     MaterialTheme {
-      GreetingText(message = "Feliz Cumpleaños Owen!", from = "De parte de Eze")
+      GreetingText(message = "Feliz Cumple, Owen!", from = "De parte de Eze")
       
     }
 }
